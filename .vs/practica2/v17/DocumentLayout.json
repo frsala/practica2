@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\desal\\Desktop\\practica2\\",
+  "WorkspaceRootPath": "C:\\Users\\desal\\Desktop\\Grupo04\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C7BBAEF6-7C17-4121-8125-7124D0D542F8}|practica2\\practica2.csproj|c:\\users\\desal\\desktop\\practica2\\practica2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C7BBAEF6-7C17-4121-8125-7124D0D542F8}|practica2\\practica2.csproj|c:\\users\\desal\\desktop\\grupo04\\practica2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C7BBAEF6-7C17-4121-8125-7124D0D542F8}|practica2\\practica2.csproj|solutionrelative:practica2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -20,9 +20,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\desal\\Desktop\\practica2\\practica2\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\desal\\Desktop\\Grupo04\\practica2\\Program.cs",
               "RelativeDocumentMoniker": "practica2\\Program.cs",
-              "ToolTip": "C:\\Users\\desal\\Desktop\\practica2\\practica2\\Program.cs",
+              "ToolTip": "C:\\Users\\desal\\Desktop\\Grupo04\\practica2\\Program.cs",
               "RelativeToolTip": "practica2\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
